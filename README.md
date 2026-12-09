@@ -3,7 +3,7 @@
 [![Build and test](https://github.com/mnwachukwu/Smogon.Calc/actions/workflows/ci.yml/badge.svg)](https://github.com/mnwachukwu/Smogon.Calc/actions/workflows/ci.yml)
 [![Data](https://github.com/mnwachukwu/Smogon.Calc/actions/workflows/data.yml/badge.svg)](https://github.com/mnwachukwu/Smogon.Calc/actions/workflows/data.yml)
 
-A structure-faithful C# port of `@smogon/calc` 0.12.0, Smogon's Pokémon damage calculator.
+A structure-faithful C# port of [`@smogon/calc` 0.12.0](https://www.npmjs.com/package/@smogon/calc/v/0.12.0), Smogon's Pokémon damage calculator.
 
 Port of `@smogon/calc` 0.12.0, smogon/damage-calc commit `d7a69cf40616057ef40faf7623df7a628e58b535`.
 
