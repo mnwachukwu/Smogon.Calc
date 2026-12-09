@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Smogon.Calc/Smogon.Calc.csproj" />
+  <Project Path="tests/Smogon.Calc.Tests/Smogon.Calc.Tests.csproj" />
+</Solution>

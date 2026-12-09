@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Smogon.Calc</RootNamespace>
+    <AssemblyName>Smogon.Calc</AssemblyName>
+    <Authors>Honko and other contributors; mnwachukwu</Authors>
+    <Description>A structure-faithful C# port of @smogon/calc 0.12.0, Smogon's Pokémon damage calculator.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Smogon.Calc.Tests" />
+  </ItemGroup>
+
+</Project>

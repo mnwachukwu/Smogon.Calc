@@ -1,0 +1,31 @@
+name: Data
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    name: Generated data
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - run: npm ci --prefix tools
+
+      - run: node tools/generate-data.ts
+
+      - run: node tools/generate-fixtures.ts
+
+      - run: git diff --exit-code
